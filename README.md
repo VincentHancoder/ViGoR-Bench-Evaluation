@@ -23,7 +23,7 @@
 **ViGoR-Bench** is a comprehensive benchmark for evaluating visual reasoning capabilities of image and video generation models. It spans **3 reasoning categories** and **20 subcategories**:
 
 <table>
-<tr><td><sub><b>Category</b></sub></td><td><sub><b>Subcategories</b></sub></td></tr>
+<tr><td width="220"><sub><b>Category</b></sub></td><td><sub><b>Subcategories</b></sub></td></tr>
 <tr><td><sub><b>Physical Reasoning</b></sub></td><td><sub>Sorting & Categorization, Situational Decision Making, Attribute Recognition, Object Assembly, Spatial Reasoning, Measurement & Verification</sub></td></tr>
 <tr><td><sub><b>Knowledge Reasoning</b></sub></td><td><sub>Common Sense, Geography, Biology, Physics, Sports, Chemistry, History</sub></td></tr>
 <tr><td><sub><b>Symbolic Reasoning</b></sub></td><td><sub>Block Building, Algebraic Calculation, Function Plotting, Jigsaw Puzzle, Klotski Puzzle, Maze Navigation, Sudoku</sub></td></tr>
@@ -35,7 +35,7 @@ Models are evaluated on **4 dimensions** (scored by Gemini as the judge):
 <tr><td><sub><b>Dimension</b></sub></td><td><sub><b>Binary (0/1)</b></sub></td><td><sub><b>CoT/Video (0–100)</b></sub></td></tr>
 <tr><td><sub><b>Background Consistency</b></sub></td><td><sub>Is the scene preserved?</sub></td><td><sub>% of frames with stable background</sub></td></tr>
 <tr><td><sub><b>Rule Obey</b></sub></td><td><sub>Are task rules followed?</sub></td><td><sub>% of frames following rules</sub></td></tr>
-<tr><td><sub><b>Reasoning Accuracy / Beneficial Action</b></sub></td><td><sub>Does output match ground truth?</sub></td><td><sub>% of frames progressing toward solution</sub></td></tr>
+<tr><td><sub><b>Reasoning Success / Accuracy</b></sub></td><td><sub>Does output match ground truth?</sub></td><td><sub>% of frames progressing toward solution</sub></td></tr>
 <tr><td><sub><b>Visual Quality</b></sub></td><td><sub>Is image quality high?</sub></td><td><sub>% of frames with good visual quality</sub></td></tr>
 </table>
 
