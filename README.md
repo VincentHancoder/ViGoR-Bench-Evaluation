@@ -1,14 +1,26 @@
-# ViGoR-Bench Evaluation Pipeline
+<div align="center">
+
+# ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners?
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv-red)](https://arxiv.org/abs/XXXX.XXXXX)
 [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/XXXX/ViGoR-Bench)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-Official evaluation pipeline for **ViGoR-Bench** (Visual Generation-of-Reasoning Benchmark), a comprehensive benchmark for evaluating visual reasoning capabilities of image/video generation models.
+**Haonan Han<sup>1,2</sup>, Jiancheng Huang<sup>2</sup>, Xiaopeng Sun<sup>2</sup>, Junyan He<sup>2,&ddagger;</sup>, Rui Yang<sup>3</sup>, Jie Hu<sup>2</sup>, Xiaojiang Peng<sup>4</sup>, Lin Ma<sup>2</sup>, Xiaoming Wei<sup>2</sup>, Xiu Li<sup>1,&dagger;</sup>**
+
+<sup>1</sup> Tsinghua University &nbsp;&nbsp; <sup>2</sup> Meituan &nbsp;&nbsp; <sup>3</sup> The University of Hong Kong &nbsp;&nbsp; <sup>4</sup> SIAT, Chinese Academy of Sciences
+
+<sup>&dagger;</sup> Corresponding author &nbsp;&nbsp; <sup>&ddagger;</sup> Project lead
+
+<br>
+
+<img src="assets/teaser_revised_final.png" width="100%">
+
+</div>
 
 ## Overview
 
-ViGoR-Bench evaluates models across **3 reasoning categories** and **20 subcategories**:
+**ViGoR-Bench** is a comprehensive benchmark for evaluating visual reasoning capabilities of image and video generation models. It spans **3 reasoning categories** and **20 subcategories**:
 
 | Category | Subcategories |
 |---|---|
@@ -25,10 +37,18 @@ Models are evaluated on **4 dimensions** (scored by Gemini as the judge):
 | **Reasoning Accuracy / Beneficial Action** | Does output match ground truth? | % of frames progressing toward solution |
 | **Visual Quality** | Is image quality high? | % of frames with good visual quality |
 
+## Evaluation Pipeline
+
+<div align="center">
+<img src="assets/pipeline-new-revised.png" width="100%">
+</div>
+
+This repository provides the **Evaluation Pipeline** (right side of the figure above). Given model outputs (single images, CoT image sequences, or videos), the pipeline uses a Multimodal LLM (Gemini) as the evaluator to score each sample along the four dimensions, producing both per-sample and aggregated metrics.
+
 ## Installation
 
 ```bash
-git clone https://github.com/XXXX/ViGoR-Bench-Eval.git
+git clone https://github.com/VincentHancoder/ViGoR-Bench-Eval.git
 cd ViGoR-Bench-Eval
 pip install -r requirements.txt
 ```
@@ -181,7 +201,7 @@ python run_video_eval.py \
 
 ## Using ViGoR-Bench Subcategories
 
-The benchmark uses a new subcategory system. You can pass subcategory names directly:
+The benchmark uses a hierarchical subcategory system. You can pass subcategory names directly:
 
 ```bash
 python run_binary_eval.py \
@@ -195,7 +215,7 @@ The mapping from subcategories to evaluation templates is automatic (see `eval_c
 
 ## Results Format
 
-Each evaluation produces a JSON file with this structure:
+Each evaluation produces a JSON file with the following structure:
 
 ```json
 {
@@ -231,6 +251,7 @@ ViGoR-Bench-Eval/
 ├── run_cot_eval.py              # CoT evaluation runner
 ├── run_video_eval.py            # Video evaluation runner
 ├── generate_average_results.py  # Results aggregation
+├── assets/                      # Figures
 └── examples/
     └── example_output.json      # Example model output format
 ```
@@ -240,9 +261,9 @@ ViGoR-Bench-Eval/
 If you use ViGoR-Bench in your research, please cite:
 
 ```bibtex
-@article{vigor-bench,
-  title={ViGoR-Bench: A Comprehensive Benchmark for Visual Generation of Reasoning},
-  author={...},
+@article{han2025vigorbench,
+  title={ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners?},
+  author={Han, Haonan and Huang, Jiancheng and Sun, Xiaopeng and He, Junyan and Yang, Rui and Hu, Jie and Peng, Xiaojiang and Ma, Lin and Wei, Xiaoming and Li, Xiu},
   journal={arXiv preprint arXiv:XXXX.XXXXX},
   year={2025}
 }
