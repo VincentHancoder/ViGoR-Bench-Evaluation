@@ -1,0 +1,58 @@
+{
+  "_description": "Example model output formats for ViGoR-Bench evaluation. Your model should produce a generated_records.json file containing a list of records in ONE of the following formats depending on output type.",
+
+  "binary_output_example": [
+    {
+      "id": "case_0001",
+      "generated_image": "output_0001.png",
+      "_comment": "Single output image. Used by run_binary_eval.py. The image file should be in the same directory as generated_records.json (or specify a relative path)."
+    },
+    {
+      "id": "case_0002",
+      "generated_image": "output_0002.png"
+    }
+  ],
+
+  "cot_output_example": [
+    {
+      "id": "case_0001",
+      "generated_cot_list": [
+        "step1_0001.png",
+        "step2_0001.png",
+        "step3_0001.png",
+        "step4_0001.png",
+        "step5_0001.png"
+      ],
+      "_comment": "Ordered list of intermediate reasoning step images. Used by run_cot_eval.py."
+    },
+    {
+      "id": "case_0002",
+      "generated_cot_list": [
+        "step1_0002.png",
+        "step2_0002.png",
+        "step3_0002.png"
+      ]
+    }
+  ],
+
+  "video_output_example": [
+    {
+      "id": "case_0001",
+      "generated_video": "output_0001.mp4",
+      "_comment": "Single output video file. Used by run_video_eval.py."
+    },
+    {
+      "id": "case_0002",
+      "generated_video": "output_0002.mp4"
+    }
+  ],
+
+  "_notes": {
+    "id_field": "The 'id' field must match the 'id' in the benchmark's records.json.",
+    "file_paths": "All file paths are relative to the --output-dir passed to the evaluation script.",
+    "binary_models": "Single-image generation models should use the binary format.",
+    "cot_models": "Chain-of-thought models that output step-by-step images should use the CoT format.",
+    "video_models": "Video generation models should use the video format.",
+    "final_frame": "For CoT and Video models, the final frame/state can also be evaluated separately using run_binary_eval.py with a generated_records.json that has 'generated_image' pointing to the last frame."
+  }
+}
