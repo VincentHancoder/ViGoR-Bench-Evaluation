@@ -1,6 +1,6 @@
 <div align="center">
 
-# ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners?
+<h1>ViGoR-Bench: How Far Are Visual Generative Models From<br>Zero-Shot Visual Reasoners?</h1>
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv-red)](https://arxiv.org/abs/XXXX.XXXXX)
 [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/VincentHancoder/ViGoR-Bench)
