@@ -1,12 +1,12 @@
 <div align="center">
 
-<h1>ViGoR-Bench: How Far Are Visual Generative Models From<br>Zero-Shot Visual Reasoners?</h1>
+<h1>ViGoR-Bench: How Far Are Visual Generative Models<br>From Zero-Shot Visual Reasoners?</h1>
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv-red)](https://arxiv.org/abs/XXXX.XXXXX)
 [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/VincentHancoder/ViGoR-Bench)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-**Haonan Han<sup>1,2</sup>, Jiancheng Huang<sup>2</sup>, Xiaopeng Sun<sup>2</sup>, Junyan He<sup>2,&ddagger;</sup>, Rui Yang<sup>3</sup>, Jie Hu<sup>2</sup>, Xiaojiang Peng<sup>4</sup>, Lin Ma<sup>2</sup>, Xiaoming Wei<sup>2</sup>, Xiu Li<sup>1,&dagger;</sup>**
+**Haonan Han<sup>1,2</sup>, Jiancheng Huang<sup>2</sup>, Xiaopeng Sun<sup>2</sup>, Junyan He<sup>2,&ddagger;</sup>, Rui Yang<sup>3</sup>, Jie Hu<sup>2</sup>, Xiaojiang Peng<sup>4</sup>,**<br>**Lin Ma<sup>2</sup>, Xiaoming Wei<sup>2</sup>, Xiu Li<sup>1,&dagger;</sup>**
 
 <sub><sup>1</sup> Tsinghua University &nbsp;&nbsp; <sup>2</sup> Meituan M17 &nbsp;&nbsp; <sup>3</sup> The University of Hong Kong &nbsp;&nbsp; <sup>4</sup> SIAT, Chinese Academy of Sciences</sub>
 
