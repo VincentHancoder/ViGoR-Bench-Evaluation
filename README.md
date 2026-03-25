@@ -3,7 +3,7 @@
 # ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners?
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv-red)](https://arxiv.org/abs/XXXX.XXXXX)
-[![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/XXXX/ViGoR-Bench)
+[![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/VincentHancoder/ViGoR-Bench)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
 **Haonan Han<sup>1,2</sup>, Jiancheng Huang<sup>2</sup>, Xiaopeng Sun<sup>2</sup>, Junyan He<sup>2,&ddagger;</sup>, Rui Yang<sup>3</sup>, Jie Hu<sup>2</sup>, Xiaojiang Peng<sup>4</sup>, Lin Ma<sup>2</sup>, Xiaoming Wei<sup>2</sup>, Xiu Li<sup>1,&dagger;</sup>**
@@ -69,7 +69,7 @@ Download the ViGoR-Bench dataset from HuggingFace:
 
 ```bash
 # Example using huggingface-cli
-huggingface-cli download XXXX/ViGoR-Bench --local-dir ./data
+huggingface-cli download VincentHancoder/ViGoR-Bench --local-dir ./data
 ```
 
 ### 3. Run Evaluation
