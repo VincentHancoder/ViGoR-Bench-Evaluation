@@ -8,9 +8,9 @@
 
 **Haonan Han<sup>1,2</sup>, Jiancheng Huang<sup>2</sup>, Xiaopeng Sun<sup>2</sup>, Junyan He<sup>2,&ddagger;</sup>, Rui Yang<sup>3</sup>, Jie Hu<sup>2</sup>, Xiaojiang Peng<sup>4</sup>, Lin Ma<sup>2</sup>, Xiaoming Wei<sup>2</sup>, Xiu Li<sup>1,&dagger;</sup>**
 
-<sup>1</sup> Tsinghua University &nbsp;&nbsp; <sup>2</sup> Meituan M17 &nbsp;&nbsp; <sup>3</sup> The University of Hong Kong &nbsp;&nbsp; <sup>4</sup> SIAT, Chinese Academy of Sciences
+<sub><sup>1</sup> Tsinghua University &nbsp;&nbsp; <sup>2</sup> Meituan M17 &nbsp;&nbsp; <sup>3</sup> The University of Hong Kong &nbsp;&nbsp; <sup>4</sup> SIAT, Chinese Academy of Sciences</sub>
 
-<sup>&dagger;</sup> Corresponding author &nbsp;&nbsp; <sup>&ddagger;</sup> Project lead
+<sub><sup>&dagger;</sup> Corresponding author &nbsp;&nbsp; <sup>&ddagger;</sup> Project lead</sub>
 
 <br>
 
