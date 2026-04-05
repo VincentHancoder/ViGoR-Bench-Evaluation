@@ -2,7 +2,7 @@
 
 <h1>ViGoR-Bench: How Far Are Visual Generative Models<br>From Zero-Shot Visual Reasoners?</h1>
 
-[![Paper](https://img.shields.io/badge/Paper-arXiv-red)](https://arxiv.org/abs/XXXX.XXXXX)
+[![Paper](https://img.shields.io/badge/Paper-arXiv-red)](https://arxiv.org/abs/2603.25823)
 [![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://vincenthancoder.github.io/ViGoR-Bench/)
 [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/VincentHancoder/ViGoR-Bench)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
@@ -264,11 +264,14 @@ ViGoR-Bench-Eval/
 If you use ViGoR-Bench in your research, please cite:
 
 ```bibtex
-@article{han2025vigorbench,
-  title={ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners?},
-  author={Han, Haonan and Huang, Jiancheng and Sun, Xiaopeng and He, Junyan and Yang, Rui and Hu, Jie and Peng, Xiaojiang and Ma, Lin and Wei, Xiaoming and Li, Xiu},
-  journal={arXiv preprint arXiv:XXXX.XXXXX},
-  year={2025}
+@misc{han2026vigorbenchfarvisualgenerative,
+      title={ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners?}, 
+      author={Haonan Han and Jiancheng Huang and Xiaopeng Sun and Junyan He and Rui Yang and Jie Hu and Xiaojiang Peng and Lin Ma and Xiaoming Wei and Xiu Li},
+      year={2026},
+      eprint={2603.25823},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2603.25823}, 
 }
 ```
 
